@@ -1,0 +1,9 @@
+# Local test artifacts
+.tmp*
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
